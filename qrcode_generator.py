@@ -1,4 +1,5 @@
 import qrcode
+input("enter the name of qr code you want to save as:")
 url=input("enter the url:").strip()
 file_path="C:\\Users\\pc\\OneDrive\\Documents\\Desktop\\qrcode.png"
 qr = qrcode.QRCode(version=1,box_size=10,border=5)
